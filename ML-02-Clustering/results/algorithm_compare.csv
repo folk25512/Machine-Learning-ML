@@ -1,0 +1,16 @@
+algorithm,k,silhouette,davies_bouldin,ARI_vs_KMeans
+K-Means,2,0.3679,1.0597,1.0
+Agglomerative (Ward),2,0.3296,1.1478,0.5987
+GMM,2,0.3546,1.0711,0.6398
+K-Means,3,0.2853,1.2926,1.0
+Agglomerative (Ward),3,0.2667,1.1998,0.5269
+GMM,3,0.2842,1.2764,0.904
+K-Means,4,0.2732,1.2885,1.0
+Agglomerative (Ward),4,0.2566,1.1935,0.6717
+GMM,4,0.1903,1.6984,0.5119
+K-Means,5,0.2902,1.1933,1.0
+Agglomerative (Ward),5,0.2557,1.3241,0.6056
+GMM,5,0.2487,1.2831,0.4508
+K-Means,6,0.2719,1.2543,1.0
+Agglomerative (Ward),6,0.2553,1.2853,0.7538
+GMM,6,0.2005,1.4833,0.4919

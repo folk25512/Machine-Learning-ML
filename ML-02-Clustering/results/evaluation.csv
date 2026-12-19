@@ -1,0 +1,12 @@
+model,metric,value
+K-Means brain state (k=2),silhouette,0.3679
+K-Means brain state (k=2),davies_bouldin,1.0597
+K-Means brain state (k=2),calinski_harabasz,191.7809
+K-Means brain state (k=2),ARI_seeds_mean,0.943
+K-Means brain state (k=2),ARI_bootstrap_mean,0.9505
+K-Means brain state (k=2),ARI_bootstrap_min,0.8022
+K-Means brain state (k=2),n_switches,26.0
+K-Means brain state (k=2),mean_state_duration_s,2.1389
+K-Means brain state (k=2),mean_duration_if_random_s,0.4996
+Microstate (k=4),GEV,0.6983
+Microstate (k=4),mean_duration_ms,74.7727

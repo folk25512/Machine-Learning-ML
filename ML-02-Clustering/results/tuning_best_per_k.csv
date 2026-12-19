@@ -1,0 +1,16 @@
+scaler,k,init,n_init,max_iter,algorithm,inertia,n_iter,silhouette,davies_bouldin,ARI_vs_base,time_s
+minmax,2,k-means++,1,10,lloyd,200.519,10,0.418,0.9232,0.9655,0.0047
+minmax,3,k-means++,1,10,lloyd,145.0421,9,0.3518,1.0746,,0.0038
+minmax,4,k-means++,1,10,lloyd,124.9362,6,0.3407,1.098,,0.0038
+minmax,5,k-means++,1,10,lloyd,107.8379,6,0.2902,1.1273,,0.004
+minmax,6,random,10,10,lloyd,90.6623,9,0.2816,1.1896,,0.0065
+robust,2,k-means++,1,10,lloyd,2073.2272,8,0.3311,1.1765,0.9149,0.0045
+robust,3,k-means++,10,10,lloyd,1663.0771,8,0.2824,1.1594,,0.0073
+robust,4,random,20,10,lloyd,1353.8906,6,0.2805,1.2702,,0.0092
+robust,5,k-means++,1,10,lloyd,1156.4059,4,0.2933,1.1781,,0.0041
+robust,6,k-means++,20,10,lloyd,1043.1297,5,0.266,1.3367,,0.0157
+standard,2,k-means++,10,10,lloyd,3897.2043,6,0.3679,1.0597,1.0,0.0105
+standard,3,k-means++,10,10,lloyd,3140.606,5,0.2853,1.2926,,0.0078
+standard,4,random,1,10,lloyd,2722.8925,6,0.2938,1.2131,,0.0038
+standard,5,random,10,10,lloyd,2173.404,10,0.2903,1.193,,0.0064
+standard,6,random,10,10,lloyd,1922.8803,10,0.2726,1.2517,,0.0073
