@@ -277,7 +277,7 @@ The tuned Decision Tree classifies ECG heartbeats into 5 classes with 96.3% accu
 
 ---
 
-## สรุปภาษาไทย (สำหรับตอบใบงาน)
+## สรุปภาษาไทย
 
 ### ความสำคัญของการจำแนก (Classification)
 
