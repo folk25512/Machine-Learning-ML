@@ -1,0 +1,13 @@
+noise_std,input,accuracy,f1_macro
+0.0,Raw signal (187 samples),0.9625,0.8303
+0.0,Medical features (21),0.963,0.8244
+0.01,Raw signal (187 samples),0.9593,0.8187
+0.01,Medical features (21),0.962,0.818
+0.02,Raw signal (187 samples),0.9508,0.7847
+0.02,Medical features (21),0.9595,0.8079
+0.03,Raw signal (187 samples),0.9375,0.7418
+0.03,Medical features (21),0.9557,0.7926
+0.05,Raw signal (187 samples),0.9017,0.6582
+0.05,Medical features (21),0.9442,0.7517
+0.08,Raw signal (187 samples),0.8452,0.5502
+0.08,Medical features (21),0.9229,0.6724

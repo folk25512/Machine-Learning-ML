@@ -1,0 +1,4 @@
+# Dataset files are too big for GitHub (> 100 MB). Download from Kaggle.
+data_/*.csv
+.venv/
+__pycache__/

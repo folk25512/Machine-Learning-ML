@@ -1,0 +1,13 @@
+dataset,class,n_beats,percent
+MIT-BIH train,N,72471,82.77
+MIT-BIH train,S,2223,2.54
+MIT-BIH train,V,5788,6.61
+MIT-BIH train,F,641,0.73
+MIT-BIH train,Q,6431,7.35
+MIT-BIH test,N,18118,82.76
+MIT-BIH test,S,556,2.54
+MIT-BIH test,V,1448,6.61
+MIT-BIH test,F,162,0.74
+MIT-BIH test,Q,1608,7.35
+PTB,Normal,4046,27.8
+PTB,Abnormal,10506,72.2

@@ -1,0 +1,4 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,depth,n_leaves
+Always N,0.8276,0.1655,0.2,0.1811,0,1
+Baseline,0.9572,0.8092,0.8085,0.8089,41,2501
+Tuned,0.963,0.869,0.7894,0.8244,16,1126

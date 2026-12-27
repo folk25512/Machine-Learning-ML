@@ -1,0 +1,2 @@
+model,accuracy,f1_macro,n_leaves
+Simple tree (depth 4),0.8991,0.4493,16

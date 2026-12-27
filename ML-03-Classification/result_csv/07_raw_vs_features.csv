@@ -1,0 +1,4 @@
+input,accuracy,f1_macro,fit_time_s,n_leaves,depth
+Raw signal (187 samples),0.9625,0.8303,18.8106,1071,16
+Medical features (21),0.963,0.8244,3.004,1126,16
+Both (208),0.9638,0.8232,28.5201,1041,16
